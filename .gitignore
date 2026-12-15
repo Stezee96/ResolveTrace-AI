@@ -1,0 +1,21 @@
+# Secrets: API keys live here, never commit them
+.env
+*.env
+!.env.example
+
+# Private planning, study notes and status logs (kept on this computer only)
+01_planning/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Temporary lock files Word creates while a document is open
+~$*
+
+# Editor and OS clutter
+.vscode/
+Thumbs.db
+desktop.ini
